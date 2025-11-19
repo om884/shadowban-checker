@@ -58,7 +58,7 @@ const Scanner = ({ onComplete }) => {
                         animate={{ opacity: 1, x: 0 }}
                         style={{ color: '#00ff41', marginBottom: '0.5rem' }}
                     >
-            > {line}
+                        {line}
                     </motion.div>
                 ))}
                 {currentStep < steps.length && (
